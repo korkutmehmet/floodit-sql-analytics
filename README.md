@@ -10,9 +10,9 @@ comparison, with every reported number generated from the queries.
 **Stack:** BigQuery (Sandbox), Standard SQL, Python (pandas, SciPy, matplotlib), dbt Core (Week 2)
 
 <!-- RESULTS:START -->
-## Key findings (Week 1)
+##### Key findings in results folder
 
-_Run `python python/run_week1.py --project <your-gcp-project-id>` to generate this section from the query results._
+
 <!-- RESULTS:END -->
 
 ## Questions answered
