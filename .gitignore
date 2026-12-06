@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Secrets: never push these
+.env
+*.json
+
+# dbt build output (Week 2)
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
