@@ -1,0 +1,8 @@
+google-cloud-bigquery>=3.25
+db-dtypes>=1.2
+pyarrow>=16
+pandas>=2.2
+pydata-google-auth>=1.8
+matplotlib>=3.9
+scipy>=1.13
+tabulate>=0.9

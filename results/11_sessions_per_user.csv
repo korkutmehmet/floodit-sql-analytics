@@ -1,0 +1,4 @@
+platform,users,sessions_30min_rule,session_start_events,avg_sessions_per_user,median_sessions_per_user
+,15175,90131,74353,5.94,2
+IOS,7765,46728,38473,6.02,2
+ANDROID,7410,43403,35880,5.86,2

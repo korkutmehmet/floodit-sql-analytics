@@ -1,0 +1,8 @@
+field,total_rows,n_null,n_empty,n_other_placeholder,pct_unusable
+city,5700000,5048360,30361,0,89.1
+operating_system,5700000,337374,0,0,5.92
+country,5700000,0,5240,0,0.09
+platform,5700000,0,0,0,0.0
+mobile_brand,5700000,0,0,0,0.0
+app_version,5700000,0,0,0,0.0
+device_category,5700000,0,0,0,0.0

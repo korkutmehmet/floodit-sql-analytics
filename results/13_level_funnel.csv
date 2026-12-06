@@ -1,0 +1,4 @@
+platform,step1_first_open,step2_level_start,step3_level_complete,conv_open_to_start,conv_start_to_complete,conv_open_to_complete,dropoff_step1_to_2,dropoff_step2_to_3
+,4319,3650,2612,0.8451,0.7156,0.6048,0.1549,0.2844
+ANDROID,2913,2425,1774,0.8325,0.7315,0.609,0.1675,0.2685
+IOS,1406,1225,838,0.8713,0.6841,0.596,0.1287,0.3159
